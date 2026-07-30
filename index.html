@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acortez — Você grava. A gente edita.</title>
+<meta name="description" content="Acortez é um estúdio de edição de vídeo focado em transformar gravações em conteúdo pronto para performar: reels, TikTok, YouTube, anúncios e cortes de podcast.">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#inicio" class="logo">
+
+      <img src="./imgs/ChatGPT Image 25 de jul. de 2026, 08_43_03.png" alt="" class="img-logo">
+
+    </a>
+
+    <nav class="nav" id="siteNav" aria-label="Navegação principal">
+      <a href="#quem-somos" class="nav-link">Quem Somos</a>
+      <a href="#portfolio" class="nav-link">Portfólio</a>
+      <a href="#ajuda" class="nav-link">Ajuda</a>
+      <a href="#contratar" class="btn btn-primary btn-sm">Contratar</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>Estúdio de edição de vídeo</p>
+
+      <h1 class="hero-title">Você grava.<br><span class="accent">A gente edita.</span></h1>
+
+      <p class="hero-sub">Transforme suas ideias em vídeos que prendem a atenção.</p>
+
+      <div class="hero-actions">
+        <a href="#contratar" class="btn btn-primary">Quero editar meu vídeo</a>
+        <a href="#portfolio" class="btn btn-ghost">Ver portfólio ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-strip frame">
+      <div class="timeline-track">
+        <div class="timeline-playhead" id="playhead" aria-hidden="true"></div>
+      </div>
+      <div class="timeline-meta">
+        <span class="mono">reel_acortez_2026.mp4</span>
+        <span class="mono" id="timecode">00:00:00:00</span>
+      </div>
+      <div class="waveform" id="waveform" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- QUEM SOMOS -->
+  <section class="about" id="quem-somos">
+    <div class="container about-inner">
+      <div class="about-text reveal">
+        <p class="eyebrow">Quem somos</p>
+        <h2>Editores que pensam em retenção, não só em corte.</h2>
+        <p>A Acortez é um estúdio de edição de vídeo focado em transformar videos estaticos e amadores em conteúdo pronto para chamar atenção nas redes sociais, no tiktok, shorts ou em campanhas publicitárias. Cuidamos do ritmo, do corte e da narrativa para que cada segundo prenda a atenção de quem assiste.</p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat">
+          <span class="stat-number mono">5+</span>
+          <span class="stat-label">vídeos entregues</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number mono">2</span>
+          <span class="stat-label">clientes atendidos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number mono">2</span>
+          <span class="stat-label">entrega média</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO / SERVIÇOS -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <p class="eyebrow reveal">Portfólio</p>
+      <h2 class="reveal">Projetos entregues.</h2>
+      
+
+      <div class="card-grid">
+
+        <article class="card reveal">
+          <div class="card-frame gradient-a frame">
+            <img src="./imgs/filosofo (2).png" alt="">
+            
+            
+          </div>
+          <h3>Video motion Topo de funil</h3>
+          <p>video topo de funil para o perfil da acortez.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-frame gradient-a frame">
+            
+            <img src="./imgs/psicologia.png" alt="">
+          </div>
+          <h3>Doutora Flavia</h3>
+          <p>video para seu perfil do instagran.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-frame gradient-b frame">
+            <img src="./imgs/filosofo.png" alt="">
+
+          </div>
+          <h3>Motion filosofico</h3>
+          <p>Video motion sobre o filosofo rené decarte.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-frame gradient-c frame">
+            <img src="./imgs/filosofo (1).png" alt="">
+
+          </div>
+          <h3>Video motion</h3>
+          <p>Video motion com frases motivacionais.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-frame gradient-a frame">
+            
+            <img src="./imgs/filosofo (3).png" alt="">
+          </div>
+          <h3>Dra Flavia</h3>
+          <p>Video para perfil da dra Flavia.</p>
+        </article>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <p class="eyebrow reveal">Depoimentos</p>
+      <h2 class="reveal"> <i class="fa-solid fa-scissors"></i> Quem já cortou com a gente.</h2>
+
+      <div class="carousel reveal" id="carousel">
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="carouselTrack">
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p class="quote">"Mandei o material bruto e recebi os reels prontos em dois dias. O engajamento da nossa página triplicou depois disso."</p>
+                <div class="testimonial-author">
+                  <span class="avatar mono">MS</span>
+                  <div>
+                    <strong>Flavia</strong>
+                    <span>Criadora de conteúdo</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p class="quote">"Os vídeos publicitários que a Acortez editou aumentaram a taxa de conversão das nossas campanhas de forma clara."</p>
+                <div class="testimonial-author">
+                  <span class="avatar mono">RD</span>
+                  <div>
+                    <strong>Rafael Duarte</strong>
+                    <span>Dono de e-commerce</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p class="quote">"Os cortes do meu podcast viraram os vídeos com melhor desempenho do canal. Time atento a cada detalhe."</p>
+                <div class="testimonial-author">
+                  <span class="avatar mono">CT</span>
+                  <div>
+                    <strong>Camila Torres</strong>
+                    <span>Podcaster</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p class="quote">"Precisávamos de consistência no conteúdo institucional e foi exatamente isso que a Acortez entregou, mês após mês."</p>
+                <div class="testimonial-author">
+                  <span class="avatar mono">BL</span>
+                  <div>
+                    <strong>Bruno Lima</strong>
+                    <span>Gerente de marketing</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p class="quote">"Meus vídeos longos ficaram com um ritmo que eu nunca tinha conseguido sozinha. A retenção do canal melhorou muito."</p>
+                <div class="testimonial-author">
+                  <span class="avatar mono">JA</span>
+                  <div>
+                    <strong>Juliana Alves</strong>
+                    <span>Youtuber</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn" aria-label="Depoimento anterior">‹</button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn" id="nextBtn" aria-label="Próximo depoimento">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AJUDA / FAQ -->
+  <section class="faq" id="ajuda">
+    <div class="container faq-inner">
+      <div class="faq-head reveal">
+        <p class="eyebrow">Ajuda</p>
+        <h2>Perguntas frequentes</h2>
+        <p>Não achou o que precisava? Fale direto com a gente.</p>
+        <a href="#contratar" class="btn btn-ghost">Falar com a Acortez <i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+
+      <div class="faq-list reveal">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quanto tempo leva para receber meu vídeo editado?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Depende do tamanho do video e da complexidade da edição que você desejar. exemplo: um video com edição simples para reels de 1 minuto a media é de uma hora. Projetos maiores, como vídeos institucionais, têm prazo combinado antes do início da edição.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quais formatos de arquivo vocês aceitam?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Trabalhamos com os principais formatos de vídeo do mercado. Você pode enviar o material bruto por um link de nuvem, sem complicação.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Preciso enviar um roteiro pronto?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Não necessariamente. você só precisa deixar claro oque voce quer fazer no video. Mas se quiser que a gente monte o video do nosso jeito é com você.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Como funciona o processo de revisão?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Depois da primeira entrega, incluímos duas rodadas de ajuste para que o vídeo final fique exatamente do jeito que você precisa.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONVERSÃO -->
+  <section class="cta-section" id="contratar">
+    <div class="cta-grid" aria-hidden="true"></div>
+    <div class="container cta-inner">
+      <p class="eyebrow eyebrow-dark reveal">Vamos começar</p>
+      <h2 class="reveal">Você tem o conteúdo.<br>A gente transforma em resultado.</h2>
+      <a href="https://wa.me/5538991056888" class="btn btn-dark reveal">Contratar a Acortez</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <a href="#inicio" class="logo logo-footer">
+        <img src="./imgs/logofundotransparente.png" alt="" class="img-logo">
+      </a>
+      <p>Estúdio de edição de vídeo. Transformamos gravações em conteúdo pronto para performar.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <a href="#quem-somos">Quem Somos</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#ajuda">Ajuda</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Redes sociais</h4>
+      <div class="social-row">
+        <a href="https://www.instagram.com/acortezmidia/" class="social-badge mono" aria-label="Instagram da Acortez"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@acortezmidia" class="social-badge mono" aria-label="TikTok da Acortez"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.youtube.com/@AcortezMidia" class="social-badge mono" aria-label="YouTube da Acortez"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="mailto:acortezmidia@gmail.com">acortezmidia@gmail.com</a>
+      <a href="https://wa.me/5538991056888">WhatsApp</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Fundadores</h4>
+      <p class="footer-founders">Fundada por <span class="name-ceo">Gustavo silva</span> e <span class="name-ceo">Miguel</span>, editores que buscam se proficionalizar a cada projeto de video.  </p>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Acortez. Todos os direitos reservados.</span>
+    <span class="mono footer-tag">EDITADO.COM.CUIDADO</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
